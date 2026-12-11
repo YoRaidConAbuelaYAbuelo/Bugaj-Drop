@@ -1,0 +1,10 @@
+node_modules/
+.env
+client/dist/
+data/uploads/*
+data/files.json
+data/*.tmp
+!data/uploads/host/.gitkeep
+!data/uploads/user/.gitkeep
+.DS_Store
+*.tsbuildinfo
